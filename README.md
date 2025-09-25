@@ -1,16 +1,120 @@
-# maps
+## 🗺️ Maps App
 
-A new Flutter project.
+A Flutter-based Google Maps & Places Search App with route drawing, search history, and location tracking.
+This app integrates Google Maps API, Nominatim OpenStreetMap API, and OSRM Routing API to provide a simple navigation experience.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 📍 Get Current Location using Geolocator.
 
-A few resources to get you started if this is your first Flutter project:
+- 🗺️ Interactive Google Map with custom markers and polylines.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🔎 Floating Search Bar to search places with autocomplete suggestions.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 📝 Search History stored locally using Bloc + SharedPreferences.
+
+- 🚗 Draw Routes between your current location and a selected destination (via OSRM API).
+
+- ⏱️ Distance & Time Estimation shown in a bottom sheet.
+
+- 📚 History Screen & Drawer for quick access to previous searches.
+
+- 🎨 Clean UI with custom colors and icons.
+
+## 📸 Screenshots
+
+## 🛠️ Tech Stack
+
+- Flutter (UI + State Management)
+
+- Google Maps Flutter (google_maps_flutter)
+
+- Geolocator (for GPS)
+
+- Bloc / Cubit (state management)
+
+- SharedPreferences (local persistence)
+
+- Nominatim API (place search)
+
+- OSRM Routing API (routes & polyline)
+
+- Material Floating Search Bar 2 (UI search bar)
+
+## 📂 Project Structure
+
+lib/
+│
+├── business_logic/
+│ └── cubit/ # HistoryCubit for managing search history
+│
+├── constants/
+│ └── colors.dart # Custom color constants
+│
+├── helpers/
+│ ├── location_helpers.dart # GPS + location logic
+│ └── services.dart # API services (Nominatim, OSRM)
+│
+├── presentation/
+│ ├── screens/
+│ │ └── history_places.dart # History places list screen
+│ └── widgets/
+│ └── my_drawer.dart # Drawer with saved places
+│
+└── map_screen.dart # Main Map screen
+
+## 🚀 Getting Started
+
+1. Clone Repo
+
+```
+ git clone https://github.com/moRan56/Maps.git
+ cd maps_app
+```
+
+2. Install Dependencies
+
+```
+ flutter pub get
+```
+
+3. Add API Keys
+
+For Google Maps Flutter, add your Google Maps API key in:
+android/app/src/main/AndroidManifest.xml
+
+```
+ <meta-data
+    android:name="com.google.android.geo.API_KEY"
+    android:value="YOUR_API_KEY"/>
+```
+
+4. Run the App
+
+```
+ flutter run
+```
+
+## 🔧 Configuration
+
+Replace OSRM & Nominatim endpoints in services.dart if needed.
+
+Ensure Location Permission is enabled for Android/iOS.
+
+## 🧪 Example Usage
+
+Open the app → Current location loads.
+
+Use the floating search bar to find a place.
+
+Select a place → Route drawn + distance & time shown.
+
+Previous searches saved in History (accessible from Drawer or History screen).
+
+## 🤝 Contributing
+
+Feel free to fork this repo and submit pull requests. 🚀
+
+## 📜 License
+
+This project is licensed under the MIT License.
