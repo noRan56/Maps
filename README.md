@@ -43,39 +43,45 @@ This app integrates Google Maps API, Nominatim OpenStreetMap API, and OSRM Routi
 
 ## 📂 Project Structure
 
-lib/
-│
-├── business_logic/
-│ └── cubit/ # HistoryCubit for managing search history
-│
-├── constants/
-│ └── colors.dart # Custom color constants
-│
-├── helpers/
-│ ├── location_helpers.dart # GPS + location logic
-│ └── services.dart # API services (Nominatim, OSRM)
-│
-├── presentation/
-│ ├── screens/
-│ │ └── history_places.dart # History places list screen
-│ └── widgets/
-│ └── my_drawer.dart # Drawer with saved places
-│
-└── map_screen.dart # Main Map screen
+```
+ lib/
+ │
+ ├── business_logic/
+ │ └── cubit/ # HistoryCubit for managing search history
+ │
+ ├── constants/
+ │ └── colors.dart # Custom color constants
+ │
+ ├── helpers/
+ │ ├── location_helpers.dart # GPS + location logic
+ │ └── services.dart # API services (Nominatim, OSRM)
+ │
+ ├── presentation/
+ │ ├── screens/
+ | |  └── map_screen.dart # Main Map screen
+ │ │  └── history_places.dart # History places list screen
+ │ └── widgets/
+ │ └── my_drawer.dart # Drawer with saved places
+ │
+ └── main.dart
 
 ## 🚀 Getting Started
 
 1. Clone Repo
 
 ```
- git clone https://github.com/moRan56/Maps.git
- cd maps_app
+
+git clone https://github.com/moRan56/Maps.git
+cd maps_app
+
 ```
 
 2. Install Dependencies
 
 ```
- flutter pub get
+
+flutter pub get
+
 ```
 
 3. Add API Keys
@@ -84,15 +90,19 @@ For Google Maps Flutter, add your Google Maps API key in:
 android/app/src/main/AndroidManifest.xml
 
 ```
- <meta-data
+
+<meta-data
     android:name="com.google.android.geo.API_KEY"
     android:value="YOUR_API_KEY"/>
+
 ```
 
 4. Run the App
 
 ```
- flutter run
+
+flutter run
+
 ```
 
 ## 🔧 Configuration
@@ -118,3 +128,4 @@ Feel free to fork this repo and submit pull requests. 🚀
 ## 📜 License
 
 This project is licensed under the MIT License.
+```
