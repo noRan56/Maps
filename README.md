@@ -64,6 +64,7 @@ This app integrates Google Maps API, Nominatim OpenStreetMap API, and OSRM Routi
  │ └── my_drawer.dart # Drawer with saved places
  │
  └── main.dart
+```
 
 ## 🚀 Getting Started
 
@@ -128,4 +129,7 @@ Feel free to fork this repo and submit pull requests. 🚀
 ## 📜 License
 
 This project is licensed under the MIT License.
+
+```
+
 ```
