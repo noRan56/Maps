@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490110101518",
+    "project_id": "maps-flutter-c4c69",
+    "storage_bucket": "maps-flutter-c4c69.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490110101518:android:28d0dcfb4763300f70345f",
+        "android_client_info": {
+          "package_name": "com.example.maps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrvyZ5z-bCJnK8hj-SOypw8XLPVHRRpfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
